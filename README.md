@@ -2,15 +2,15 @@
 
 # Hi, I'm Felix 👋
 
-### A Full-Stack Developer passionate about React & Kotlin.
+### A Full-Stack Developer passionate about React & IoT.
 
 <p>
-Currently exploring the worlds of <b>Blockchain</b>, <b>SaaS Development</b>, and <b>System Automation</b>.
+Currently exploring the worlds of <b>SaaS Development</b>, and <b>System Automation</b>.
 </p>
 
 ---
 
-### 🚀 Tech Stack
+### Tech Stack
 
 <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
 <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" />
@@ -38,7 +38,7 @@ Currently exploring the worlds of <b>Blockchain</b>, <b>SaaS Development</b>, an
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=richardd-f&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="Felix's Stats" />
